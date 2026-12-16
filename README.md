@@ -46,7 +46,7 @@ One command, for Claude Code, Antigravity, Gemini CLI and other
 agents that read the open Agent Skills format:
 
 ```bash
-npx skills add rklghhfg-bot/zelva-studio-short-maker
+npx skills add jit286/zelva-studio-short-maker
 ```
 
 ### Claude
@@ -54,7 +54,7 @@ npx skills add rklghhfg-bot/zelva-studio-short-maker
 Claude Code (personal, all projects):
 
 ```bash
-git clone https://github.com/rklghhfg-bot/zelva-studio-short-maker.git ~/.claude/skills/zelva-studio-short-maker
+git clone https://github.com/jit286/zelva-studio-short-maker.git ~/.claude/skills/zelva-studio-short-maker
 ```
 
 Or inside one project: clone into `.claude/skills/zelva-studio-short-maker` instead.
@@ -71,13 +71,13 @@ upload the ZIP (code execution must be on in
 Workspace (this project only):
 
 ```bash
-git clone https://github.com/rklghhfg-bot/zelva-studio-short-maker.git .agents/skills/zelva-studio-short-maker
+git clone https://github.com/jit286/zelva-studio-short-maker.git .agents/skills/zelva-studio-short-maker
 ```
 
 Global (all projects):
 
 ```bash
-git clone https://github.com/rklghhfg-bot/zelva-studio-short-maker.git ~/.gemini/config/skills/zelva-studio-short-maker
+git clone https://github.com/jit286/zelva-studio-short-maker.git ~/.gemini/config/skills/zelva-studio-short-maker
 ```
 
 Then invoke it with `/zelva-studio-short-maker` or just describe the task and
@@ -88,7 +88,7 @@ Antigravity picks it up.
 Gemini CLI:
 
 ```bash
-gemini skills install https://github.com/rklghhfg-bot/zelva-studio-short-maker.git
+gemini skills install https://github.com/jit286/zelva-studio-short-maker.git
 ```
 
 Then run `/skills reload` and `/skills list` inside Gemini CLI to
